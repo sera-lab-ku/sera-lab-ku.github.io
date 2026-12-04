@@ -703,10 +703,6 @@ body:has(.hero--campus, .page-intro--image) .site-header { text-shadow: 0 1px 8p
 .person-card__body { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; padding: 1.05rem 0 0.9rem; }
 .person-card__body h3 { font-size: 1.05rem; letter-spacing: var(--tracking-heading); }
 .person-card__body p { margin-top: 0.25rem; color: var(--ink-soft); font-size: 0.7rem; line-height: 1.5; }
-.person-card__links { display: flex; flex: 0 0 auto; gap: 0.4rem; }
-.person-card__links a, .person-card__links span { display: inline-flex; width: 2.4rem; height: 2.4rem; justify-content: center; align-items: center; border: 1px solid var(--line); border-radius: 999px; transition: color 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease); }
-.person-card__links svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
-.person-card__links a:hover { color: var(--paper-white); background: var(--crimson); border-color: var(--crimson); }
 .person-card .tag-list { padding-bottom: 0.1rem; }
 .recruitment-strip { padding: 1.3rem 0; color: var(--paper-white); background: var(--ink); }
 .recruitment-strip__inner { display: flex; justify-content: space-between; gap: 2rem; align-items: center; }
