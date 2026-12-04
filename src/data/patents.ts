@@ -1,5 +1,13 @@
-/** Titles, application numbers, dates, and status transcribed from Seyeon Kim's CV. */
+/** Application details transcribed from the faculty CV and filing reports. */
 export const patents = [
+  {
+    number: "10-2026-0238386",
+    title: "정적 그래프 가속기에서 단일 검증 호출 내 키-값 캐시 수리를 이용한 트리 투기 디코딩 방법 및 장치",
+    language: "ko",
+    filed: "2026-11-24",
+    status: "Applied",
+    country: "KR"
+  },
   {
     number: "10-2026-0154812",
     title: "엔피유스퍼: 모바일 NPU에서 실시간 전사를 위한 중복 연산 제거 시스템",
