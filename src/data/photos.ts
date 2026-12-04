@@ -1,4 +1,5 @@
 import type { ImageMetadata } from "astro";
+import portAiChallengeAward from "../../photo/2026/port-ai-challenge-award-2026.jpg";
 import ictAiTechDay from "../../photo/2026/ict-ai-tech-day-2026.jpg";
 import labGroupTigerStatue from "../../photo/2026/lab-group-tiger-statue-2026.jpg";
 import collaborationWorkshop01 from "../../photo/2026/icnl-sera-workshop-2026.webp";
@@ -29,6 +30,13 @@ export type PhotoYear = {
 export const photoYears: PhotoYear[] = [{
   year: 2026,
   posts: [
+    {
+      title: "항만문제해결 AI 공모전 수상 (한국정보산업연합회 회장상)",
+      photos: [{
+        image: portAiChallengeAward,
+        alt: "A SERA Lab member on stage holding the silver prize board at the 2026 Smart Maritime Logistics × AI Mission Challenge"
+      }]
+    },
     {
       title: "ICT AI TECH DAY",
       photos: [{
