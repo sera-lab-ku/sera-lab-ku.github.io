@@ -695,7 +695,7 @@ body:has(.hero--campus, .page-intro--image) .site-header { text-shadow: 0 1px 8p
 .people-group__heading .eyebrow { margin: 0; }
 .people-group__heading h2 { font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.7rem); font-weight: 400; letter-spacing: var(--tracking-display); }
 .people-group__heading > span { color: var(--crimson); font-family: var(--mono); font-size: 0.65rem; }
-.people-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.people-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
 .person-card { padding: 0.75rem; color: var(--ink); background: var(--paper-white); }
 .person-card__image { aspect-ratio: 1.02; overflow: hidden; background: var(--fog); }
 .person-card__image img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; filter: saturate(0.88); transition: filter 300ms var(--ease), transform 400ms var(--ease); }
@@ -703,9 +703,10 @@ body:has(.hero--campus, .page-intro--image) .site-header { text-shadow: 0 1px 8p
 .person-card__body { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; padding: 1.05rem 0 0.9rem; }
 .person-card__body h3 { font-size: 1.05rem; letter-spacing: var(--tracking-heading); }
 .person-card__body p { margin-top: 0.25rem; color: var(--ink-soft); font-size: 0.7rem; line-height: 1.5; }
-.person-card__body a { display: inline-flex; min-height: 1.9rem; flex: 0 0 auto; gap: 0.42rem; align-items: center; padding: 0.35rem 0.62rem; border: 1px solid var(--line); border-radius: 999px; font-size: 0.61rem; font-weight: 700; line-height: 1; white-space: nowrap; transition: color 180ms var(--ease), background 180ms var(--ease); }
-.person-card__body a span:last-child { font-size: 0.82rem; }
-.person-card__body a:hover { color: var(--paper-white); background: var(--crimson); }
+.person-card__links { display: flex; flex: 0 0 auto; gap: 0.4rem; }
+.person-card__links a, .person-card__links span { display: inline-flex; width: 2.4rem; height: 2.4rem; justify-content: center; align-items: center; border: 1px solid var(--line); border-radius: 999px; transition: color 180ms var(--ease), background 180ms var(--ease), border-color 180ms var(--ease); }
+.person-card__links svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
+.person-card__links a:hover { color: var(--paper-white); background: var(--crimson); border-color: var(--crimson); }
 .person-card .tag-list { padding-bottom: 0.1rem; }
 .recruitment-strip { padding: 1.3rem 0; color: var(--paper-white); background: var(--ink); }
 .recruitment-strip__inner { display: flex; justify-content: space-between; gap: 2rem; align-items: center; }
@@ -1211,6 +1212,7 @@ body:has(.hero--campus, .page-intro--image) .site-header { text-shadow: 0 1px 8p
    2x2 block and pick up the borders the single-row rules cannot provide. */
 @media (max-width: 1100px) {
   .research-grid { grid-template-columns: repeat(2, 1fr); }
+  .people-grid { grid-template-columns: repeat(3, 1fr); }
   .research-card:nth-child(2n + 1) { border-left: 1px solid var(--line); }
   .research-card:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
 }
