@@ -31,6 +31,8 @@ export type Person = {
   interests: string[];
   image: string;
   email?: string;
+  github?: string;
+  linkedin?: string;
 };
 
 export const applicationFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLSeAnj70hrt7R7Asfrycud-yz-zSpkPSczDkFA2dOMluAJ-hdg/viewform?usp=dialog";
@@ -142,14 +144,8 @@ export const people: Person[] = [
     group: "PhD",
     interests: ["Edge NPU", "Real-time transcription", "Translation"],
     image: "/assets/images/team/shlee_photo.jpg",
+    github: "https://github.com/Si-Hyeon-Lee",
     email: "sihyeon78945@gmail.com"
-  },
-  {
-    name: "Byeongjun Kwon",
-    role: "Undergraduate Researcher",
-    group: "Undergraduate",
-    interests: ["vLLM", "GPU kernel optimization"],
-    image: "/assets/images/team/bjkwon_photo.png"
   },
   {
     name: "Jeongsu Hwang",
@@ -159,19 +155,28 @@ export const people: Person[] = [
     image: "/assets/images/team/jshwang_photo.jpg"
   },
   {
+    name: "Hyeram Shin",
+    role: "Undergraduate Researcher",
+    group: "Undergraduate",
+    interests: [],
+    image: "/assets/images/team/hrshin_photo.jpg"
+  },
+  {
     name: "Sungwon Woo",
     role: "Master Student",
     group: "Master",
     interests: ["Multi-agent systems", "Edge AI systems", "GPU kernel optimization"],
     image: "/assets/images/team/swwoo_photo.JPG",
+    github: "https://github.com/woosys",
     email: "wkehdck753@naver.com"
   },
   {
     name: "Yereum Choi",
     role: "Master Student",
     group: "Master",
-    interests: ["AIOps", "RL for cloud scheduling"],
+    interests: ["AIOps", "RL for cloud scheduling", "Sensor-Driven AI Systems"],
     image: "/assets/images/team/yrchoi_photo.png",
+    github: "https://github.com/fusiontwo",
     email: "yr0955@gmail.com"
   },
   {
