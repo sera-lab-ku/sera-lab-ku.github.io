@@ -217,7 +217,7 @@ export const publications: Publication[] = [
     type: "Conference",
     image: "/assets/images/publications/npusper.png",
     imageFit: "contain",
-    link: "/papers/npusper.pdf",
+    link: "https://arxiv.org/pdf/2607.01108",
     note: "Accepted",
     areas: ["edge"]
   },
