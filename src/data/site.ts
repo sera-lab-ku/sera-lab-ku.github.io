@@ -200,7 +200,7 @@ export const people: Person[] = [
 export const publications: Publication[] = [
   {
     title: "AutoDraft: Automatic Cost-Performance Adaptation in User-Cloud Distributed Speculative Decoding",
-    authors: "Pyeongjun Choi, Donghyeon Kim, Sihyeon Lee, Seyeon Kim, Jinhyun So, Jeongho Kwak",
+    authors: "Pyeongjun Choi, Donghyeon Kim, Sihyeon Lee, Jinhyun So, Seyeon Kim, Jeongho Kwak",
     venue: "IEEE INFOCOM",
     year: 2027,
     type: "Conference",
