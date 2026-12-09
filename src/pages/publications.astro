@@ -11,7 +11,7 @@ const years = [...new Set(publications.map((publication) => publication.year))];
   <section class="section section--paper publications-page">
     <div class="shell">
       <header class="content-divider"><h1>Publication</h1></header>
-      <div class="publications-page__summary"><span>{publications.length} selected publications</span><span>2021 — 2026</span></div>
+      <div class="publications-page__summary"><span>{publications.length} selected publications</span><span>{Math.min(...years)} — {Math.max(...years)}</span></div>
       {years.map((year) => (
         <section class="publication-year" aria-labelledby={`year-${year}`}>
           <h2 id={`year-${year}`}>{year}</h2>

@@ -100,6 +100,7 @@ export const researchAreas: {
 export const newsPageSize = 8;
 
 export const news: NewsItem[] = [
+  { date: "2026.12", label: "Publication", title: "AutoDraft has been accepted to IEEE INFOCOM 2027! Congratulations to Pyeongjun Choi (ICNL), Donghyeon Kim (ICNL), and Sihyeon Lee!", venues: ["IEEE INFOCOM 2027"], people: ["Pyeongjun Choi", "Donghyeon Kim", "Sihyeon Lee"], papers: ["AutoDraft"] },
   { date: "2026.09", label: "Publication", title: "NPUsper has been accepted to NeurIPS 2026! Congratulations to Hojeong Lee, Sihyeon Lee, and Sungwon Woo! Sihyeon and Sungwon carried out this work during their undergraduate research internships.", venues: ["NeurIPS 2026"], people: ["Hojeong Lee", "Sihyeon Lee", "Sungwon Woo", "Sihyeon", "Sungwon"], papers: ["NPUsper"] },
   { date: "2026.08", label: "Community", title: "Three master’s students joined the lab." },
   { date: "2026.07", label: "Publication", title: "A new paper was accepted to ACM SIGCOMM 2026.", venues: ["ACM SIGCOMM 2026"] },
@@ -197,6 +198,17 @@ export const people: Person[] = [
 ];
 
 export const publications: Publication[] = [
+  {
+    title: "AutoDraft: Automatic Cost-Performance Adaptation in User-Cloud Distributed Speculative Decoding",
+    authors: "Pyeongjun Choi, Donghyeon Kim, Sihyeon Lee, Seyeon Kim, Jinhyun So, Jeongho Kwak",
+    venue: "IEEE INFOCOM",
+    year: 2027,
+    type: "Conference",
+    image: "/assets/images/publications/autodraft.png",
+    imageFit: "contain",
+    note: "Accepted",
+    areas: ["edge", "infra"]
+  },
   {
     title: "NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs",
     authors: "Hojeong Lee*, Sihyeon Lee*, Sungwon Woo, Chengpo Yan, Suman Banerjee, Seyeon Kim (* equal contribution)",
