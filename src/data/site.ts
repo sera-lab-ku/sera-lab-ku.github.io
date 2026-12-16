@@ -189,6 +189,13 @@ export const people: Person[] = [
     email: "wodydy0507@korea.ac.kr"
   },
   {
+    name: "Kyungmin Mok",
+    role: "Master Student",
+    group: "Master",
+    interests: ["VLA"],
+    image: "/assets/images/team/kmmok_photo.jpg"
+  },
+  {
     name: "Hyeonjoon Jang",
     role: "Visiting Researcher · Ph.D. at KAIST EE",
     group: "Visiting",

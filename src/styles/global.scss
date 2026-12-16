@@ -949,6 +949,11 @@ body:has(.hero--campus, .page-intro--image) .site-header { text-shadow: 0 1px 8p
 .photo-feed__bookmark { justify-self: end; }
 .photo-feed__footer { padding: 0.1rem 1rem 1rem; }
 .photo-feed__caption { display: grid; gap: 0.25rem; }
+.photo-feed__caption h3,
+.hero-showcase__caption-title {
+  word-break: keep-all;
+  text-wrap: balance;
+}
 .photo-feed__caption h3 { font-size: 0.82rem; font-weight: 400; letter-spacing: -0.002em; line-height: 1.45; }
 .photo-feed__caption h3 strong { margin-right: 0.2rem; font-weight: 700; }
 .photo-feed__caption p { color: var(--ink-soft); font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.035em; text-transform: uppercase; }
